@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookFinder | Discover Your Next Read</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="/" class="logo">
+            <span class="logo-icon">B</span>
+            <span>Book<span class="logo-highlight">Finder</span></span>
+        </a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#discover">Discover</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <a href="#discover" class="nav-button">Find a Book ↗</a>
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    <span class="dot"></span>
+                    YOUR PERSONAL BOOK DISCOVERY ENGINE
+                </div>
+
+                <h1>
+                    Find your next
+                    <span>favorite story.</span>
+                </h1>
+
+                <p>
+                    Discover books that match your interests.
+                    Powered by machine learning and personalized recommendations.
+                </p>
+
+                <a href="#discover" class="primary-button">
+                    Explore Books <span>→</span>
+                </a>
+
+            </div>
+
+            <div class="hero-art">
+                <div class="book-stack book-one"></div>
+                <div class="book-stack book-two"></div>
+                <div class="book-stack book-three"></div>
+                <div class="hero-circle"></div>
+
+                <div class="floating-note">
+                    <span>✦</span>
+                    A new chapter awaits.
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- SEARCH SECTION -->
+
+        <section class="discover-section" id="discover">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">BOOK DISCOVERY</span>
+                    <h2>What would you like to read?</h2>
+                    <p>Search for a book to get recommendations similar to it.</p>
+                </div>
+            </div>
+
+
+            <div class="search-container">
+
+                <div class="search-box">
+                    <span class="search-icon">⌕</span>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search by book title..."
+                        autocomplete="off"
+                    >
+
+                    <button id="searchButton">Search</button>
+                </div>
+
+                <div id="searchResults" class="search-results"></div>
+
+            </div>
+
+
+            <!-- SELECTED BOOK -->
+
+            <div id="selectedSection" class="selected-section hidden">
+
+                <div class="selected-heading">
+                    <h3>Selected Book</h3>
+                    <button id="clearSelection" class="text-button">Change book ×</button>
+                </div>
+
+                <div id="selectedBook" class="selected-book"></div>
+
+                <div class="user-input-container">
+
+                    <div>
+                        <label for="userId">User ID <span>(Optional)</span></label>
+                        <p>Enter your Book-Crossing User ID for personalized results.</p>
+                    </div>
+
+                    <input
+                        type="number"
+                        id="userId"
+                        placeholder="e.g. 276747"
+                        min="1"
+                    >
+
+                </div>
+
+                <button id="recommendButton" class="recommend-button">
+                    <span>✦</span> Generate Recommendations
+                </button>
+
+            </div>
+
+
+            <!-- RECOMMENDATIONS -->
+
+            <section id="recommendationSection" class="recommendation-section hidden">
+
+                <div class="recommendation-heading">
+                    <div>
+                        <span class="eyebrow">PICKED FOR YOU</span>
+                        <h2>Your Recommended Books</h2>
+                        <p>Books selected by our machine learning recommendation system.</p>
+                    </div>
+                </div>
+
+                <div id="recommendationResults" class="book-grid"></div>
+
+            </section>
+
+            <div id="statusMessage" class="status-message"></div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+
+        <section class="about-section" id="about">
+
+            <div class="about-content">
+                <span class="eyebrow">BEHIND BOOKFINDER</span>
+
+                <h2>More than a search.<br>It's a smarter way to read.</h2>
+
+                <p>
+                    BookFinder uses machine learning to discover books
+                    based on book similarities and user rating patterns.
+                    Its hybrid recommendation approach combines
+                    content-based filtering and collaborative filtering.
+                </p>
+            </div>
+
+            <div class="feature-grid">
+
+                <div class="feature-card">
+                    <span>01</span>
+                    <h3>Content Based</h3>
+                    <p>Find books with similar titles, authors and publishing information.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span>02</span>
+                    <h3>Collaborative</h3>
+                    <p>Use patterns from user ratings to discover interesting books.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span>03</span>
+                    <h3>Hybrid System</h3>
+                    <p>Combine both approaches for personalized recommendations.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <div class="logo">
+            <span class="logo-icon">B</span>
+            <span>Book<span class="logo-highlight">Finder</span></span>
+        </div>
+
+        <p>Built with Machine Learning & curiosity.</p>
+        <span>© 2026 BookFinder</span>
+    </footer>
+
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
